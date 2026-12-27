@@ -1,0 +1,12 @@
+pub const BG: u32 = 0x14161b;
+pub const PANEL: u32 = 0x1b1e25;
+pub const RAISED: u32 = 0x262a33;
+pub const HOVER: u32 = 0x323743;
+pub const BORDER: u32 = 0x363c48;
+pub const TEXT: u32 = 0xe8eaee;
+pub const DIM: u32 = 0x9aa1af;
+pub const ACCENT: u32 = 0xd5303a;
+pub const ACCENT_HOVER: u32 = 0xe5454e;
+pub const ACCENT_DIM: u32 = 0x4a2027;
+pub const WARN: u32 = 0xf0b429;
+pub const OK: u32 = 0x4fc17c;

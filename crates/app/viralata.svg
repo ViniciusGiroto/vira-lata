@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Vira-lata caramelo with headphones</title>
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d98f45"/>
+      <stop offset=".12" stop-color="#eba75f"/>
+      <stop offset=".88" stop-color="#eba75f"/>
+      <stop offset="1" stop-color="#d98f45"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3d3846"/>
+      <stop offset=".3" stop-color="#77767b"/>
+      <stop offset=".5" stop-color="#5e5c64"/>
+      <stop offset=".7" stop-color="#77767b"/>
+      <stop offset="1" stop-color="#3d3846"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3584e4"/>
+      <stop offset=".35" stop-color="#62a0ea"/>
+      <stop offset="1" stop-color="#3584e4"/>
+    </linearGradient>
+    <path id="head" d="M64 15 C89 15 101 35 101 60 C101 74 96 82 91 91 C86 104 78 113 64 113 C50 113 42 104 37 91 C32 82 27 74 27 60 C27 35 39 15 64 15 Z"/>
+    <path id="ear" d="M39 25 C26 24 15 38 12 58 C9 76 11 92 18 99 C22 103 27 101 30 95 C35 84 34 71 38 57 C41 47 47 41 46 33 C45.500 28 43 25.300 39 25 Z"/>
+    <rect id="pad" x="7" y="47" width="21" height="36" rx="9"/>
+  </defs>
+
+  <!-- head, with the darker edge below that gives it depth -->
+  <use href="#head" y="5" fill="#a5622a"/>
+  <use href="#head" fill="url(#fur)"/>
+
+  <!-- muzzle -->
+  <path d="M64 64 C79 64 88 75 85 90 C82 103 74 109 64 109 C54 109 46 103 43 90 C40 75 49 64 64 64 Z" fill="#fbe3c0"/>
+
+  <!-- ears -->
+  <g id="ears">
+    <use href="#ear" y="4" fill="#7d4a1f"/>
+    <use href="#ear" fill="#b8722f"/>
+    <g transform="matrix(-1 0 0 1 128 0)">
+      <use href="#ear" y="4" fill="#7d4a1f"/>
+      <use href="#ear" fill="#b8722f"/>
+    </g>
+  </g>
+
+  <!-- eyes -->
+  <g fill="#241f31">
+    <circle cx="48" cy="61" r="5.500"/>
+    <circle cx="80" cy="61" r="5.500"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="49.800" cy="59" r="1.800"/>
+    <circle cx="81.800" cy="59" r="1.800"/>
+  </g>
+
+  <g fill="#fbe3c0">
+    <ellipse cx="50" cy="48.500" rx="5" ry="2.800" transform="rotate(-14 50 48.500)"/>
+    <ellipse cx="78" cy="48.500" rx="5" ry="2.800" transform="rotate(14 78 48.500)"/>
+  </g>
+
+  <!-- tongue, mouth, nose -->
+  <path d="M57.500 92 H70.500 V99 C70.500 108 57.500 108 57.500 99 Z" fill="#ed6a72"/>
+  <path d="M51 88 C53 95 61 96 64 89.500 C67 96 75 95 77 88" fill="none" stroke="#3d3846" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M64 82 V89" stroke="#3d3846" stroke-width="3" stroke-linecap="round"/>
+  <path d="M54.500 75.500 C54.500 70.500 73.500 70.500 73.500 75.500 C73.500 80.500 68 84.500 64 84.500 C60 84.500 54.500 80.500 54.500 75.500 Z" fill="#241f31"/>
+  <path d="M59 74.600 C61 73.400 65 73.400 67 74.600" fill="none" stroke="#77767b" stroke-width="1.800" stroke-linecap="round"/>
+
+  <!-- headphones -->
+  <path d="M18 54 C18 26 38 11 64 11 C90 11 110 26 110 54" fill="none" stroke="#241f31" stroke-width="9" stroke-linecap="round" transform="translate(0 3)"/>
+  <path d="M18 54 C18 26 38 11 64 11 C90 11 110 26 110 54" fill="none" stroke="url(#band)" stroke-width="9" stroke-linecap="round"/>
+  <use href="#pad" y="4" fill="#1a5fb4"/>
+  <use href="#pad" fill="url(#cup)"/>
+  <g transform="matrix(-1 0 0 1 128 0)">
+    <use href="#pad" y="4" fill="#1a5fb4"/>
+    <use href="#pad" fill="url(#cup)"/>
+  </g>
+</svg>

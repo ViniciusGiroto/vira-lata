@@ -1,0 +1,20 @@
+[package]
+name = "viralata"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "One window to configure peripherals that only have Windows software"
+
+[dependencies]
+common.workspace = true
+fortrek = { path = "../fortrek" }
+redragon = { path = "../redragon" }
+anyhow.workspace = true
+gpui = { version = "0.3", default-features = false, features = ["wayland", "x11", "font-kit"] }
+gpui_platform = { version = "0.3", features = ["wayland", "x11", "font-kit"] }
+
+[dev-dependencies]
+gpui = { version = "0.3", default-features = false, features = ["test-support"] }
+
+[lints]
+workspace = true

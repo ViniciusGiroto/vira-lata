@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Vira-lata
+Comment=Configure keyboards, mice and other peripherals
+Exec=viralata
+Icon=viralata
+Terminal=false
+Categories=Settings;HardwareSettings;
+StartupWMClass=viralata

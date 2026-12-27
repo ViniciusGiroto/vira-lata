@@ -1,0 +1,3 @@
+# One `use` per crate, in three groups: std, other crates, this crate.
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"

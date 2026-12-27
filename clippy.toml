@@ -1,0 +1,25 @@
+# A failing test is supposed to panic.
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-indexing-slicing-in-tests = true
+
+# These have no lint of their own. The crates allow them in tests.
+disallowed-macros = [
+    { path = "std::assert", reason = "it panics; return an error" },
+    { path = "std::assert_eq", reason = "it panics; return an error" },
+    { path = "std::assert_ne", reason = "it panics; return an error" },
+]
+disallowed-methods = [
+    { path = "std::vec::Vec::remove", reason = "it panics out of range; use `retain` or `pop`" },
+    { path = "std::vec::Vec::swap_remove", reason = "it panics out of range; use `retain` or `pop`" },
+    { path = "std::vec::Vec::insert", reason = "it panics out of range" },
+    { path = "std::vec::Vec::split_off", reason = "it panics out of range; use `split_at_checked`" },
+    { path = "std::vec::Vec::drain", reason = "it panics out of range" },
+    { path = "std::vec::Vec::splice", reason = "it panics out of range" },
+    { path = "slice::copy_from_slice", reason = "it panics if the lengths differ; use `common::bytes::put`" },
+    { path = "slice::clone_from_slice", reason = "it panics if the lengths differ" },
+    { path = "slice::split_at", reason = "it panics out of range; use `split_at_checked`" },
+    { path = "slice::split_at_mut", reason = "it panics out of range; use `split_at_mut_checked`" },
+    { path = "slice::swap", reason = "it panics out of range; use `get_disjoint_mut`" },
+]
